@@ -350,3 +350,5 @@ Made with ❤️ by **SMB Robotics** — Building smart solutions with Arduino &
 ---
 
 > ⭐ If you found this project helpful, please give it a star!
+
+[Project overview, pin assignments and setup notes](docs/project-overview.md)
