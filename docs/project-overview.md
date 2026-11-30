@@ -20,6 +20,15 @@ flowchart TD
 - The Arduino updates the space count and shows the result on an I2C LCD.
 - A gate-close timeout handles the case where a vehicle triggers a sensor but does not pass through.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Arduino Uno | Counts available spaces and controls the barrier | The project README identifies the Uno. |
+| Two FC-51 infrared modules | Detect entry and exit on the scale layout | Separate inputs in the Arduino sketch. |
+| SG90 hobby servo | Moves the prototype barrier | PWM-style servo control signal. |
+| 16 × 2 character LCD | Displays the current available-space count | I²C address 0x27. |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -43,3 +52,12 @@ flowchart TD
 
 - [source/firmware/LICENSE](../source/firmware/LICENSE)
 - [source/firmware/car_parking_system/car_parking_system.ino](../source/firmware/car_parking_system/car_parking_system.ino)
+
+## Release notes
+
+- The component list comes from the local project README.
+
+## Project images
+
+![Original scale parking model showing the barrier servo and infrared sensors.](../assets/docs/parking-prototype.webp)
+*Original scale parking model showing the barrier servo and infrared sensors.*
