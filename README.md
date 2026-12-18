@@ -2,6 +2,8 @@
 
 ### By [SMB Robotics](https://github.com/shahidRafiq407)
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete 🚗 Smart Car Parking System guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/arduino-car-parking-system/).
+
 > An Arduino-based automated car parking system using **2 IR Sensors**, a **Servo Motor** (barrier gate), and a **16x2 I2C LCD Display** to manage vehicle entry/exit and track available parking slots in real-time.
 
 ![Project Photo](car%20parking%20system.jpg)
@@ -352,3 +354,7 @@ Made with ❤️ by **SMB Robotics** — Building smart solutions with Arduino &
 > ⭐ If you found this project helpful, please give it a star!
 
 [Project overview, pin assignments and setup notes](docs/project-overview.md)
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
